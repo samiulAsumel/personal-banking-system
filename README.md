@@ -42,3 +42,7 @@ Current Balance:  5500
 - There is a single account, no authentication, and no transaction history.
 - Amounts use floating-point numbers, which is not safe for real money.
 - There are no automated tests yet.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
